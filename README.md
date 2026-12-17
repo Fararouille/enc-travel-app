@@ -3,6 +3,7 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Capacitor](https://img.shields.io/badge/Capacitor-7-119EFF?logo=capacitor&logoColor=white)](https://capacitorjs.com/)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF?logo=vite&logoColor=white)](https://vitejs.dev/)
+![CI](https://github.com/Fararouille/enc-travel-app/actions/workflows/ci.yml/badge.svg)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 Native **iOS / Android** shell for the ENC Travel website — a French travel
@@ -33,7 +34,21 @@ npm run build:android # release APK (needs Android SDK)
 
 npm run sync:ios     # build + sync into ios/
 npm run doctor       # Capacitor environment check
+npm test             # run the Vitest unit test suite (CI runs it too)
 ```
+
+## 🧪 Testing
+
+```bash
+npm test             # vitest run — unit tests for router, favorites,
+                     # platform utils, tab metadata and external links
+```
+
+Tests live in `src/**/__tests__/` and run in Node with the Capacitor
+plugins mocked — no device, browser or network needed. Every push and pull
+request is verified by GitHub Actions (type-check → build → tests):
+
+![CI](https://github.com/Fararouille/enc-travel-app/actions/workflows/ci.yml/badge.svg)
 
 ## 📁 Structure
 
