@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- TODO(PUSH): APNs push entitlement.
+	     Set aps-environment to "production" once the App ID fr.enc.travel has the
+	     Push Notifications capability enabled and an APNs Auth Key (.p8) is uploaded
+	     to your push provider. "development" is fine for TestFlight/dev builds. -->
+	<key>aps-environment</key>
+	<string>development</string>
+	<!-- TODO(DEEP LINKS): Universal Links (Associated Domains).
+	     Host apple-app-site-association (AASA) at:
+	       https://enc-travel.fr/.well-known/apple-app-site-association
+	       https://www.enc-travel.fr/.well-known/apple-app-site-association
+	       https://resa.egypt-nile-cruises.fr/.well-known/apple-app-site-association
+	     The AASA JSON must contain the appID "TEAMID.fr.enc.travel" (replace TEAMID
+	     with your real Apple Developer Team ID) and the paths you want to open. -->
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>applinks:enc-travel.fr</string>
+		<string>applinks:www.enc-travel.fr</string>
+		<string>applinks:resa.egypt-nile-cruises.fr</string>
+	</array>
+</dict>
+</plist>
